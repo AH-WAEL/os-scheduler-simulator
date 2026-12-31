@@ -1,0 +1,4 @@
+#id	arrival	runtime	priority	MemorySize
+1	1	4	5	100
+2	2	3	2	200
+3	3	2	8	60
