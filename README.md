@@ -22,7 +22,7 @@ make build
 
 `-sch` picks the algorithm: `1` shortest job first, `2` highest priority first, `3` round robin (`-q` sets the time slice), `4` multilevel feedback queue (also uses `-q`).
 
-Results are written to `scheduler.log`, `memory.log` and `scheduler.perf`. The scheduler keeps waiting for new jobs, so press Ctrl+C when the last one finishes.
+Results are written to `scheduler.log` (events), `memory.log` (allocations) and `scheduler.perf` (averages). The scheduler keeps waiting for new jobs, so press Ctrl+C when the last one finishes.
 
 ## Team
 
